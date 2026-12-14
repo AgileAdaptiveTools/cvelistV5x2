@@ -1,5 +1,848 @@
 [
   {
+    "fetchTime": "2026-12-14T01:51:35.638Z",
+    "numberOfChanges": 139,
+    "new": [
+      {
+        "cveId": "CVE-2026-112367",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112367",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112367.json",
+        "dateUpdated": "2026-12-13T16:32:30.796Z"
+      },
+      {
+        "cveId": "CVE-2026-114465",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-114465",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/114xxx/CVE-2026-114465.json",
+        "dateUpdated": "2026-12-13T16:32:25.794Z"
+      },
+      {
+        "cveId": "CVE-2026-124547",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-124547",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124547.json",
+        "dateUpdated": "2026-12-13T23:52:35.855Z"
+      },
+      {
+        "cveId": "CVE-2026-124548",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-124548",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/124xxx/CVE-2026-124548.json",
+        "dateUpdated": "2026-12-13T23:53:45.562Z"
+      },
+      {
+        "cveId": "CVE-2026-126600",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-126600",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126600.json",
+        "dateUpdated": "2026-12-13T16:32:10.795Z"
+      },
+      {
+        "cveId": "CVE-2026-126602",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-126602",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126602.json",
+        "dateUpdated": "2026-12-13T16:32:15.792Z"
+      },
+      {
+        "cveId": "CVE-2026-126603",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-126603",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/126xxx/CVE-2026-126603.json",
+        "dateUpdated": "2026-12-13T16:32:05.793Z"
+      },
+      {
+        "cveId": "CVE-2026-129847",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-129847",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129847.json",
+        "dateUpdated": "2026-12-13T23:45:08.278Z"
+      },
+      {
+        "cveId": "CVE-2026-129848",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-129848",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129848.json",
+        "dateUpdated": "2026-12-13T23:45:23.973Z"
+      },
+      {
+        "cveId": "CVE-2026-129849",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-129849",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/129xxx/CVE-2026-129849.json",
+        "dateUpdated": "2026-12-13T23:46:06.903Z"
+      },
+      {
+        "cveId": "CVE-2026-130448",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-130448",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130448.json",
+        "dateUpdated": "2026-12-13T16:32:00.793Z"
+      },
+      {
+        "cveId": "CVE-2026-133623",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-133623",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133623.json",
+        "dateUpdated": "2026-12-13T16:31:55.794Z"
+      },
+      {
+        "cveId": "CVE-2026-144105",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144105",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144105.json",
+        "dateUpdated": "2026-12-13T18:34:54.785Z"
+      },
+      {
+        "cveId": "CVE-2026-144502",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144502",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144502.json",
+        "dateUpdated": "2026-12-13T16:31:45.902Z"
+      },
+      {
+        "cveId": "CVE-2026-148778",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148778",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148778.json",
+        "dateUpdated": "2026-12-13T11:00:11.946Z"
+      },
+      {
+        "cveId": "CVE-2026-148781",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148781",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148781.json",
+        "dateUpdated": "2026-12-13T18:34:28.893Z"
+      },
+      {
+        "cveId": "CVE-2026-148782",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148782",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148782.json",
+        "dateUpdated": "2026-12-13T16:00:31.880Z"
+      },
+      {
+        "cveId": "CVE-2026-148787",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148787",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148787.json",
+        "dateUpdated": "2026-12-13T18:34:15.432Z"
+      },
+      {
+        "cveId": "CVE-2026-148800",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148800",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148800.json",
+        "dateUpdated": "2026-12-13T18:34:41.851Z"
+      },
+      {
+        "cveId": "CVE-2026-149260",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-149260",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149260.json",
+        "dateUpdated": "2026-12-13T23:28:10.259Z"
+      },
+      {
+        "cveId": "CVE-2026-149261",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-149261",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149261.json",
+        "dateUpdated": "2026-12-13T23:28:29.084Z"
+      },
+      {
+        "cveId": "CVE-2026-149263",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-149263",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149263.json",
+        "dateUpdated": "2026-12-13T23:28:43.480Z"
+      },
+      {
+        "cveId": "CVE-2026-149264",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-149264",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149264.json",
+        "dateUpdated": "2026-12-13T23:28:56.719Z"
+      },
+      {
+        "cveId": "CVE-2026-149265",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-149265",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149265.json",
+        "dateUpdated": "2026-12-13T23:29:12.456Z"
+      },
+      {
+        "cveId": "CVE-2026-149266",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-149266",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149266.json",
+        "dateUpdated": "2026-12-13T23:29:28.404Z"
+      },
+      {
+        "cveId": "CVE-2026-149267",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-149267",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149267.json",
+        "dateUpdated": "2026-12-13T23:29:42.931Z"
+      },
+      {
+        "cveId": "CVE-2026-150693",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150693",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150693.json",
+        "dateUpdated": "2026-12-13T10:15:15.426Z"
+      },
+      {
+        "cveId": "CVE-2026-150694",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150694",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150694.json",
+        "dateUpdated": "2026-12-13T11:15:18.732Z"
+      },
+      {
+        "cveId": "CVE-2026-150695",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150695",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150695.json",
+        "dateUpdated": "2026-12-13T11:30:18.428Z"
+      },
+      {
+        "cveId": "CVE-2026-150696",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150696",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150696.json",
+        "dateUpdated": "2026-12-13T11:45:14.697Z"
+      },
+      {
+        "cveId": "CVE-2026-150697",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150697",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150697.json",
+        "dateUpdated": "2026-12-13T12:00:22.350Z"
+      },
+      {
+        "cveId": "CVE-2026-150698",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150698",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150698.json",
+        "dateUpdated": "2026-12-13T12:15:11.115Z"
+      },
+      {
+        "cveId": "CVE-2026-150699",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150699",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150699.json",
+        "dateUpdated": "2026-12-13T12:30:25.462Z"
+      },
+      {
+        "cveId": "CVE-2026-150700",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150700",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150700.json",
+        "dateUpdated": "2026-12-13T12:45:24.293Z"
+      },
+      {
+        "cveId": "CVE-2026-150701",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150701",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150701.json",
+        "dateUpdated": "2026-12-13T13:00:23.738Z"
+      },
+      {
+        "cveId": "CVE-2026-150702",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150702",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150702.json",
+        "dateUpdated": "2026-12-13T13:15:22.189Z"
+      },
+      {
+        "cveId": "CVE-2026-150708",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150708",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150708.json",
+        "dateUpdated": "2026-12-13T13:30:21.043Z"
+      },
+      {
+        "cveId": "CVE-2026-150709",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150709",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150709.json",
+        "dateUpdated": "2026-12-13T13:45:16.145Z"
+      },
+      {
+        "cveId": "CVE-2026-150710",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150710",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150710.json",
+        "dateUpdated": "2026-12-13T14:00:26.280Z"
+      },
+      {
+        "cveId": "CVE-2026-150717",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150717",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150717.json",
+        "dateUpdated": "2026-12-13T14:15:16.647Z"
+      },
+      {
+        "cveId": "CVE-2026-150718",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150718",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150718.json",
+        "dateUpdated": "2026-12-13T14:30:11.447Z"
+      },
+      {
+        "cveId": "CVE-2026-150719",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150719",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150719.json",
+        "dateUpdated": "2026-12-13T14:45:21.366Z"
+      },
+      {
+        "cveId": "CVE-2026-150720",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150720",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150720.json",
+        "dateUpdated": "2026-12-13T15:00:21.407Z"
+      },
+      {
+        "cveId": "CVE-2026-150721",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150721",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150721.json",
+        "dateUpdated": "2026-12-13T15:15:17.655Z"
+      },
+      {
+        "cveId": "CVE-2026-150722",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150722",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150722.json",
+        "dateUpdated": "2026-12-13T15:30:15.252Z"
+      },
+      {
+        "cveId": "CVE-2026-150723",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150723",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150723.json",
+        "dateUpdated": "2026-12-13T15:45:20.988Z"
+      },
+      {
+        "cveId": "CVE-2026-150724",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150724",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150724.json",
+        "dateUpdated": "2026-12-13T16:00:21.705Z"
+      },
+      {
+        "cveId": "CVE-2026-150725",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150725",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150725.json",
+        "dateUpdated": "2026-12-13T16:15:14.262Z"
+      },
+      {
+        "cveId": "CVE-2026-150734",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150734",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150734.json",
+        "dateUpdated": "2026-12-13T16:30:18.698Z"
+      },
+      {
+        "cveId": "CVE-2026-150735",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150735",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150735.json",
+        "dateUpdated": "2026-12-13T16:45:15.089Z"
+      },
+      {
+        "cveId": "CVE-2026-150736",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150736",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150736.json",
+        "dateUpdated": "2026-12-13T17:00:20.484Z"
+      },
+      {
+        "cveId": "CVE-2026-150737",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150737",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150737.json",
+        "dateUpdated": "2026-12-13T17:30:24.711Z"
+      },
+      {
+        "cveId": "CVE-2026-150741",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150741",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150741.json",
+        "dateUpdated": "2026-12-13T17:45:15.558Z"
+      },
+      {
+        "cveId": "CVE-2026-150742",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150742",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150742.json",
+        "dateUpdated": "2026-12-13T18:15:20.008Z"
+      },
+      {
+        "cveId": "CVE-2026-150743",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150743",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150743.json",
+        "dateUpdated": "2026-12-13T18:30:17.976Z"
+      },
+      {
+        "cveId": "CVE-2026-150744",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150744",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150744.json",
+        "dateUpdated": "2026-12-13T18:45:18.876Z"
+      },
+      {
+        "cveId": "CVE-2026-150745",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150745",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150745.json",
+        "dateUpdated": "2026-12-13T19:00:23.104Z"
+      },
+      {
+        "cveId": "CVE-2026-150746",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150746",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150746.json",
+        "dateUpdated": "2026-12-13T19:15:16.072Z"
+      },
+      {
+        "cveId": "CVE-2026-150747",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150747",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150747.json",
+        "dateUpdated": "2026-12-13T19:30:16.831Z"
+      },
+      {
+        "cveId": "CVE-2026-150748",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150748",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150748.json",
+        "dateUpdated": "2026-12-13T19:45:19.332Z"
+      },
+      {
+        "cveId": "CVE-2026-150749",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150749",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150749.json",
+        "dateUpdated": "2026-12-13T20:00:18.214Z"
+      },
+      {
+        "cveId": "CVE-2026-150750",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150750",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150750.json",
+        "dateUpdated": "2026-12-13T20:15:17.989Z"
+      },
+      {
+        "cveId": "CVE-2026-150751",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150751",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150751.json",
+        "dateUpdated": "2026-12-13T20:30:18.833Z"
+      },
+      {
+        "cveId": "CVE-2026-150753",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150753",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150753.json",
+        "dateUpdated": "2026-12-13T20:45:19.397Z"
+      },
+      {
+        "cveId": "CVE-2026-150754",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150754",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150754.json",
+        "dateUpdated": "2026-12-13T21:00:28.986Z"
+      },
+      {
+        "cveId": "CVE-2026-150755",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150755",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150755.json",
+        "dateUpdated": "2026-12-13T21:15:22.219Z"
+      },
+      {
+        "cveId": "CVE-2026-150756",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150756",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150756.json",
+        "dateUpdated": "2026-12-13T21:30:21.852Z"
+      },
+      {
+        "cveId": "CVE-2026-150757",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150757",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150757.json",
+        "dateUpdated": "2026-12-13T21:45:21.430Z"
+      },
+      {
+        "cveId": "CVE-2026-150767",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150767",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150767.json",
+        "dateUpdated": "2026-12-13T22:00:26.790Z"
+      },
+      {
+        "cveId": "CVE-2026-150768",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150768",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150768.json",
+        "dateUpdated": "2026-12-13T22:15:09.957Z"
+      },
+      {
+        "cveId": "CVE-2026-150769",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150769",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150769.json",
+        "dateUpdated": "2026-12-13T22:30:23.096Z"
+      },
+      {
+        "cveId": "CVE-2026-150770",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150770",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150770.json",
+        "dateUpdated": "2026-12-13T22:45:22.923Z"
+      },
+      {
+        "cveId": "CVE-2026-150771",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150771",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150771.json",
+        "dateUpdated": "2026-12-13T23:00:32.545Z"
+      },
+      {
+        "cveId": "CVE-2026-150772",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150772",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150772.json",
+        "dateUpdated": "2026-12-13T23:15:25.383Z"
+      },
+      {
+        "cveId": "CVE-2026-150773",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150773",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150773.json",
+        "dateUpdated": "2026-12-13T23:30:24.602Z"
+      },
+      {
+        "cveId": "CVE-2026-150774",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150774",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150774.json",
+        "dateUpdated": "2026-12-13T23:45:27.480Z"
+      },
+      {
+        "cveId": "CVE-2026-150775",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150775",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150775.json",
+        "dateUpdated": "2026-12-14T00:00:32.374Z"
+      },
+      {
+        "cveId": "CVE-2026-150777",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150777",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150777.json",
+        "dateUpdated": "2026-12-14T00:15:26.870Z"
+      },
+      {
+        "cveId": "CVE-2026-150778",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150778",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150778.json",
+        "dateUpdated": "2026-12-14T00:45:38.904Z"
+      },
+      {
+        "cveId": "CVE-2026-150779",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150779",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150779.json",
+        "dateUpdated": "2026-12-14T01:00:29.909Z"
+      },
+      {
+        "cveId": "CVE-2026-150780",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150780",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150780.json",
+        "dateUpdated": "2026-12-14T01:15:21.057Z"
+      },
+      {
+        "cveId": "CVE-2026-150781",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150781",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150781.json",
+        "dateUpdated": "2026-12-14T01:30:24.718Z"
+      },
+      {
+        "cveId": "CVE-2026-150782",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150782",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150782.json",
+        "dateUpdated": "2026-12-14T01:45:27.145Z"
+      },
+      {
+        "cveId": "CVE-2026-151059",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151059",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151059.json",
+        "dateUpdated": "2026-12-13T15:13:00.318Z"
+      },
+      {
+        "cveId": "CVE-2026-151060",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151060",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151060.json",
+        "dateUpdated": "2026-12-13T15:12:59.234Z"
+      },
+      {
+        "cveId": "CVE-2026-151061",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151061",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151061.json",
+        "dateUpdated": "2026-12-13T15:12:58.187Z"
+      },
+      {
+        "cveId": "CVE-2026-151062",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151062",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151062.json",
+        "dateUpdated": "2026-12-13T15:12:57.063Z"
+      },
+      {
+        "cveId": "CVE-2026-151063",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151063",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151063.json",
+        "dateUpdated": "2026-12-13T15:12:55.961Z"
+      },
+      {
+        "cveId": "CVE-2026-151064",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151064",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151064.json",
+        "dateUpdated": "2026-12-13T15:12:54.865Z"
+      },
+      {
+        "cveId": "CVE-2026-151065",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151065",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151065.json",
+        "dateUpdated": "2026-12-13T15:12:53.779Z"
+      },
+      {
+        "cveId": "CVE-2026-151066",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151066",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151066.json",
+        "dateUpdated": "2026-12-13T15:12:52.713Z"
+      },
+      {
+        "cveId": "CVE-2026-151067",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151067",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151067.json",
+        "dateUpdated": "2026-12-13T15:12:51.570Z"
+      },
+      {
+        "cveId": "CVE-2026-151068",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151068",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151068.json",
+        "dateUpdated": "2026-12-13T15:12:50.456Z"
+      },
+      {
+        "cveId": "CVE-2026-151073",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151073",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151073.json",
+        "dateUpdated": "2026-12-13T15:12:49.305Z"
+      },
+      {
+        "cveId": "CVE-2026-151084",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151084",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151084.json",
+        "dateUpdated": "2026-12-14T01:13:32.598Z"
+      },
+      {
+        "cveId": "CVE-2026-151096",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151096",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151096.json",
+        "dateUpdated": "2026-12-13T18:54:50.980Z"
+      },
+      {
+        "cveId": "CVE-2026-151097",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-151097",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/151xxx/CVE-2026-151097.json",
+        "dateUpdated": "2026-12-13T18:54:49.918Z"
+      }
+    ],
+    "updated": [
+      {
+        "cveId": "CVE-2024-3727",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2024-3727",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/3xxx/CVE-2024-3727.json",
+        "dateUpdated": "2026-12-13T10:37:23.362Z"
+      },
+      {
+        "cveId": "CVE-2024-9355",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2024-9355",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2024/9xxx/CVE-2024-9355.json",
+        "dateUpdated": "2026-12-13T15:49:01.741Z"
+      },
+      {
+        "cveId": "CVE-2026-101056",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-101056",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/101xxx/CVE-2026-101056.json",
+        "dateUpdated": "2026-12-14T00:47:16.087Z"
+      },
+      {
+        "cveId": "CVE-2026-121844",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-121844",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121844.json",
+        "dateUpdated": "2026-12-13T13:22:37.755Z"
+      },
+      {
+        "cveId": "CVE-2026-123275",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-123275",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123275.json",
+        "dateUpdated": "2026-12-13T18:39:27.374Z"
+      },
+      {
+        "cveId": "CVE-2026-127925",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-127925",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/127xxx/CVE-2026-127925.json",
+        "dateUpdated": "2026-12-13T21:07:58.539Z"
+      },
+      {
+        "cveId": "CVE-2026-136086",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136086",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136086.json",
+        "dateUpdated": "2026-12-13T18:35:21.142Z"
+      },
+      {
+        "cveId": "CVE-2026-137118",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137118",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137118.json",
+        "dateUpdated": "2026-12-13T18:40:45.728Z"
+      },
+      {
+        "cveId": "CVE-2026-140024",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-140024",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140024.json",
+        "dateUpdated": "2026-12-13T18:41:24.332Z"
+      },
+      {
+        "cveId": "CVE-2026-141003",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-141003",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141003.json",
+        "dateUpdated": "2026-12-13T18:35:34.065Z"
+      },
+      {
+        "cveId": "CVE-2026-142131",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142131",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142131.json",
+        "dateUpdated": "2026-12-13T18:41:50.039Z"
+      },
+      {
+        "cveId": "CVE-2026-144121",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144121",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144121.json",
+        "dateUpdated": "2026-12-13T18:37:57.046Z"
+      },
+      {
+        "cveId": "CVE-2026-144123",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144123",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144123.json",
+        "dateUpdated": "2026-12-13T18:38:48.643Z"
+      },
+      {
+        "cveId": "CVE-2026-144169",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144169",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144169.json",
+        "dateUpdated": "2026-12-13T18:39:40.263Z"
+      },
+      {
+        "cveId": "CVE-2026-144398",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144398",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144398.json",
+        "dateUpdated": "2026-12-13T18:39:53.138Z"
+      },
+      {
+        "cveId": "CVE-2026-145345",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145345",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145345.json",
+        "dateUpdated": "2026-12-13T18:41:37.173Z"
+      },
+      {
+        "cveId": "CVE-2026-146431",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-146431",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146431.json",
+        "dateUpdated": "2026-12-13T20:05:49.821Z"
+      },
+      {
+        "cveId": "CVE-2026-146735",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-146735",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/146xxx/CVE-2026-146735.json",
+        "dateUpdated": "2026-12-13T18:40:06.560Z"
+      },
+      {
+        "cveId": "CVE-2026-147314",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-147314",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147314.json",
+        "dateUpdated": "2026-12-13T18:37:05.474Z"
+      },
+      {
+        "cveId": "CVE-2026-147718",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-147718",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147718.json",
+        "dateUpdated": "2026-12-13T18:40:19.452Z"
+      },
+      {
+        "cveId": "CVE-2026-147720",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-147720",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/147xxx/CVE-2026-147720.json",
+        "dateUpdated": "2026-12-13T18:41:11.456Z"
+      },
+      {
+        "cveId": "CVE-2026-148645",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148645",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148645.json",
+        "dateUpdated": "2026-12-13T18:37:44.153Z"
+      },
+      {
+        "cveId": "CVE-2026-148654",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148654",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148654.json",
+        "dateUpdated": "2026-12-13T18:38:35.766Z"
+      },
+      {
+        "cveId": "CVE-2026-148655",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148655",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148655.json",
+        "dateUpdated": "2026-12-13T18:39:01.527Z"
+      },
+      {
+        "cveId": "CVE-2026-148658",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148658",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148658.json",
+        "dateUpdated": "2026-12-13T18:38:22.888Z"
+      },
+      {
+        "cveId": "CVE-2026-148661",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148661",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148661.json",
+        "dateUpdated": "2026-12-13T18:38:09.959Z"
+      },
+      {
+        "cveId": "CVE-2026-148727",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148727",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148727.json",
+        "dateUpdated": "2026-12-13T18:37:18.358Z"
+      },
+      {
+        "cveId": "CVE-2026-148745",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148745",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148745.json",
+        "dateUpdated": "2026-12-13T18:35:59.817Z"
+      },
+      {
+        "cveId": "CVE-2026-148746",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148746",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148746.json",
+        "dateUpdated": "2026-12-13T18:36:12.708Z"
+      },
+      {
+        "cveId": "CVE-2026-148756",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148756",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148756.json",
+        "dateUpdated": "2026-12-13T18:36:26.117Z"
+      },
+      {
+        "cveId": "CVE-2026-148775",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148775",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148775.json",
+        "dateUpdated": "2026-12-13T18:35:46.967Z"
+      },
+      {
+        "cveId": "CVE-2026-148777",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148777",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148777.json",
+        "dateUpdated": "2026-12-13T18:35:08.240Z"
+      },
+      {
+        "cveId": "CVE-2026-148809",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-148809",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/148xxx/CVE-2026-148809.json",
+        "dateUpdated": "2026-12-13T18:36:51.927Z"
+      },
+      {
+        "cveId": "CVE-2026-149866",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-149866",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/149xxx/CVE-2026-149866.json",
+        "dateUpdated": "2026-12-13T18:40:32.334Z"
+      },
+      {
+        "cveId": "CVE-2026-150415",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150415",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150415.json",
+        "dateUpdated": "2026-12-13T18:39:14.459Z"
+      },
+      {
+        "cveId": "CVE-2026-150510",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150510",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150510.json",
+        "dateUpdated": "2026-12-14T00:47:17.380Z"
+      },
+      {
+        "cveId": "CVE-2026-150814",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-150814",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/150xxx/CVE-2026-150814.json",
+        "dateUpdated": "2026-12-13T18:36:39.024Z"
+      },
+      {
+        "cveId": "CVE-2026-33818",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-33818",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/33xxx/CVE-2026-33818.json",
+        "dateUpdated": "2026-12-13T23:21:30.935Z"
+      },
+      {
+        "cveId": "CVE-2026-42504",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-42504",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/42xxx/CVE-2026-42504.json",
+        "dateUpdated": "2026-12-13T23:21:29.610Z"
+      },
+      {
+        "cveId": "CVE-2026-6204",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-6204",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/6xxx/CVE-2026-6204.json",
+        "dateUpdated": "2026-12-13T22:23:35.422Z"
+      },
+      {
+        "cveId": "CVE-2026-76575",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-76575",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76575.json",
+        "dateUpdated": "2026-12-13T18:37:31.266Z"
+      },
+      {
+        "cveId": "CVE-2026-93391",
+        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-93391",
+        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93391.json",
+        "dateUpdated": "2026-12-13T18:40:58.592Z"
+      }
+    ],
+    "error": []
+  },
+  {
     "fetchTime": "2026-12-13T10:09:10.118Z",
     "numberOfChanges": 94,
     "new": [
@@ -124963,1413 +125806,6 @@
         "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-86469",
         "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/86xxx/CVE-2026-86469.json",
         "dateUpdated": "2026-12-07T04:12:11.653Z"
-      }
-    ],
-    "error": []
-  },
-  {
-    "fetchTime": "2026-12-07T00:43:00.127Z",
-    "numberOfChanges": 37,
-    "new": [
-      {
-        "cveId": "CVE-2026-144700",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144700",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144700.json",
-        "dateUpdated": "2026-12-06T23:39:09.891Z"
-      },
-      {
-        "cveId": "CVE-2026-145762",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145762",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145762.json",
-        "dateUpdated": "2026-12-06T23:00:25.028Z"
-      },
-      {
-        "cveId": "CVE-2026-145763",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145763",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145763.json",
-        "dateUpdated": "2026-12-06T23:15:10.858Z"
-      },
-      {
-        "cveId": "CVE-2026-145766",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145766",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145766.json",
-        "dateUpdated": "2026-12-06T23:30:23.684Z"
-      },
-      {
-        "cveId": "CVE-2026-145767",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145767",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145767.json",
-        "dateUpdated": "2026-12-06T23:45:21.369Z"
-      },
-      {
-        "cveId": "CVE-2026-145768",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145768",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145768.json",
-        "dateUpdated": "2026-12-07T00:00:29.625Z"
-      },
-      {
-        "cveId": "CVE-2026-145769",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145769",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145769.json",
-        "dateUpdated": "2026-12-07T00:15:21.878Z"
-      },
-      {
-        "cveId": "CVE-2026-145770",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145770",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145770.json",
-        "dateUpdated": "2026-12-07T00:30:23.150Z"
-      }
-    ],
-    "updated": [
-      {
-        "cveId": "CVE-2026-112314",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112314",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112314.json",
-        "dateUpdated": "2026-12-07T00:36:49.582Z"
-      },
-      {
-        "cveId": "CVE-2026-112315",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112315",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112315.json",
-        "dateUpdated": "2026-12-07T00:36:16.683Z"
-      },
-      {
-        "cveId": "CVE-2026-112316",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112316",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112316.json",
-        "dateUpdated": "2026-12-07T00:36:21.654Z"
-      },
-      {
-        "cveId": "CVE-2026-112317",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112317",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112317.json",
-        "dateUpdated": "2026-12-07T00:36:24.332Z"
-      },
-      {
-        "cveId": "CVE-2026-112318",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112318",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112318.json",
-        "dateUpdated": "2026-12-07T00:36:28.183Z"
-      },
-      {
-        "cveId": "CVE-2026-112319",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112319",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112319.json",
-        "dateUpdated": "2026-12-07T00:36:30.304Z"
-      },
-      {
-        "cveId": "CVE-2026-112320",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112320",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112320.json",
-        "dateUpdated": "2026-12-07T00:36:33.073Z"
-      },
-      {
-        "cveId": "CVE-2026-112321",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112321",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112321.json",
-        "dateUpdated": "2026-12-07T00:36:33.283Z"
-      },
-      {
-        "cveId": "CVE-2026-112322",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112322",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112322.json",
-        "dateUpdated": "2026-12-07T00:36:35.777Z"
-      },
-      {
-        "cveId": "CVE-2026-112323",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-112323",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/112xxx/CVE-2026-112323.json",
-        "dateUpdated": "2026-12-07T00:36:38.266Z"
-      },
-      {
-        "cveId": "CVE-2026-119079",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-119079",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119079.json",
-        "dateUpdated": "2026-12-07T00:36:43.833Z"
-      },
-      {
-        "cveId": "CVE-2026-142800",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142800",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142800.json",
-        "dateUpdated": "2026-12-06T23:50:21.736Z"
-      },
-      {
-        "cveId": "CVE-2026-142814",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142814",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142814.json",
-        "dateUpdated": "2026-12-06T23:50:23.522Z"
-      },
-      {
-        "cveId": "CVE-2026-142815",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142815",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142815.json",
-        "dateUpdated": "2026-12-06T23:50:25.337Z"
-      },
-      {
-        "cveId": "CVE-2026-142817",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142817",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142817.json",
-        "dateUpdated": "2026-12-06T23:50:27.271Z"
-      },
-      {
-        "cveId": "CVE-2026-142827",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142827",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142827.json",
-        "dateUpdated": "2026-12-06T23:50:29.179Z"
-      },
-      {
-        "cveId": "CVE-2026-142829",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142829",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142829.json",
-        "dateUpdated": "2026-12-06T23:50:31.111Z"
-      },
-      {
-        "cveId": "CVE-2026-142850",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142850",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142850.json",
-        "dateUpdated": "2026-12-06T23:50:33.111Z"
-      },
-      {
-        "cveId": "CVE-2026-142876",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142876",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142876.json",
-        "dateUpdated": "2026-12-06T23:50:34.876Z"
-      },
-      {
-        "cveId": "CVE-2026-142983",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142983",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142983.json",
-        "dateUpdated": "2026-12-06T23:50:36.640Z"
-      },
-      {
-        "cveId": "CVE-2026-142987",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142987",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142987.json",
-        "dateUpdated": "2026-12-06T23:50:38.439Z"
-      },
-      {
-        "cveId": "CVE-2026-142990",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142990",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142990.json",
-        "dateUpdated": "2026-12-06T23:50:40.183Z"
-      },
-      {
-        "cveId": "CVE-2026-143012",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-143012",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143012.json",
-        "dateUpdated": "2026-12-06T23:50:41.984Z"
-      },
-      {
-        "cveId": "CVE-2026-143043",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-143043",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143043.json",
-        "dateUpdated": "2026-12-06T23:50:43.706Z"
-      },
-      {
-        "cveId": "CVE-2026-143045",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-143045",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143045.json",
-        "dateUpdated": "2026-12-06T23:50:45.550Z"
-      },
-      {
-        "cveId": "CVE-2026-143093",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-143093",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143093.json",
-        "dateUpdated": "2026-12-06T23:50:47.384Z"
-      },
-      {
-        "cveId": "CVE-2026-143204",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-143204",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143204.json",
-        "dateUpdated": "2026-12-06T23:50:49.204Z"
-      },
-      {
-        "cveId": "CVE-2026-145738",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145738",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145738.json",
-        "dateUpdated": "2026-12-07T00:12:17.465Z"
-      },
-      {
-        "cveId": "CVE-2026-32985",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-32985",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/32xxx/CVE-2026-32985.json",
-        "dateUpdated": "2026-12-06T21:39:09.432Z"
-      }
-    ],
-    "error": []
-  },
-  {
-    "fetchTime": "2026-12-06T18:46:18.376Z",
-    "numberOfChanges": 148,
-    "new": [
-      {
-        "cveId": "CVE-2026-107467",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-107467",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107467.json",
-        "dateUpdated": "2026-12-06T15:16:26.001Z"
-      },
-      {
-        "cveId": "CVE-2026-107468",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-107468",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107468.json",
-        "dateUpdated": "2026-12-06T15:16:27.659Z"
-      },
-      {
-        "cveId": "CVE-2026-107469",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-107469",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107469.json",
-        "dateUpdated": "2026-12-06T15:16:30.997Z"
-      },
-      {
-        "cveId": "CVE-2026-107470",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-107470",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/107xxx/CVE-2026-107470.json",
-        "dateUpdated": "2026-12-06T15:16:32.642Z"
-      },
-      {
-        "cveId": "CVE-2026-135978",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-135978",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/135xxx/CVE-2026-135978.json",
-        "dateUpdated": "2026-12-06T12:09:35.234Z"
-      },
-      {
-        "cveId": "CVE-2026-136102",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136102",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136102.json",
-        "dateUpdated": "2026-12-06T12:09:34.663Z"
-      },
-      {
-        "cveId": "CVE-2026-136111",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136111",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136111.json",
-        "dateUpdated": "2026-12-06T16:46:01.433Z"
-      },
-      {
-        "cveId": "CVE-2026-136756",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136756",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136756.json",
-        "dateUpdated": "2026-12-06T11:06:38.582Z"
-      },
-      {
-        "cveId": "CVE-2026-137890",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137890",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137890.json",
-        "dateUpdated": "2026-12-06T12:09:35.389Z"
-      },
-      {
-        "cveId": "CVE-2026-137891",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137891",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137891.json",
-        "dateUpdated": "2026-12-06T12:09:35.011Z"
-      },
-      {
-        "cveId": "CVE-2026-137892",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137892",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137892.json",
-        "dateUpdated": "2026-12-06T12:09:33.957Z"
-      },
-      {
-        "cveId": "CVE-2026-137983",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137983",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137983.json",
-        "dateUpdated": "2026-12-06T12:09:34.553Z"
-      },
-      {
-        "cveId": "CVE-2026-137984",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137984",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137984.json",
-        "dateUpdated": "2026-12-06T12:09:36.082Z"
-      },
-      {
-        "cveId": "CVE-2026-138323",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-138323",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/138xxx/CVE-2026-138323.json",
-        "dateUpdated": "2026-12-06T12:09:41.065Z"
-      },
-      {
-        "cveId": "CVE-2026-141090",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-141090",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141090.json",
-        "dateUpdated": "2026-12-06T12:09:36.784Z"
-      },
-      {
-        "cveId": "CVE-2026-143986",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-143986",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143986.json",
-        "dateUpdated": "2026-12-06T16:45:35.730Z"
-      },
-      {
-        "cveId": "CVE-2026-143992",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-143992",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143992.json",
-        "dateUpdated": "2026-12-06T16:45:48.608Z"
-      },
-      {
-        "cveId": "CVE-2026-143993",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-143993",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/143xxx/CVE-2026-143993.json",
-        "dateUpdated": "2026-12-06T16:45:22.834Z"
-      },
-      {
-        "cveId": "CVE-2026-144000",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144000",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144000.json",
-        "dateUpdated": "2026-12-06T12:09:36.351Z"
-      },
-      {
-        "cveId": "CVE-2026-144002",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144002",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144002.json",
-        "dateUpdated": "2026-12-06T12:09:37.142Z"
-      },
-      {
-        "cveId": "CVE-2026-144007",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144007",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144007.json",
-        "dateUpdated": "2026-12-06T16:46:27.157Z"
-      },
-      {
-        "cveId": "CVE-2026-144008",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144008",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144008.json",
-        "dateUpdated": "2026-12-06T16:46:14.301Z"
-      },
-      {
-        "cveId": "CVE-2026-144009",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144009",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144009.json",
-        "dateUpdated": "2026-12-06T16:45:08.958Z"
-      },
-      {
-        "cveId": "CVE-2026-144016",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144016",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144016.json",
-        "dateUpdated": "2026-12-06T12:09:40.992Z"
-      },
-      {
-        "cveId": "CVE-2026-144021",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144021",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144021.json",
-        "dateUpdated": "2026-12-06T12:09:36.702Z"
-      },
-      {
-        "cveId": "CVE-2026-144026",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144026",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144026.json",
-        "dateUpdated": "2026-12-06T16:44:56.046Z"
-      },
-      {
-        "cveId": "CVE-2026-144030",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144030",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144030.json",
-        "dateUpdated": "2026-12-06T13:00:27.862Z"
-      },
-      {
-        "cveId": "CVE-2026-144031",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144031",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144031.json",
-        "dateUpdated": "2026-12-06T13:00:27.521Z"
-      },
-      {
-        "cveId": "CVE-2026-144180",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-144180",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/144xxx/CVE-2026-144180.json",
-        "dateUpdated": "2026-12-06T12:09:36.428Z"
-      },
-      {
-        "cveId": "CVE-2026-145604",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145604",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145604.json",
-        "dateUpdated": "2026-12-06T15:04:03.323Z"
-      },
-      {
-        "cveId": "CVE-2026-145649",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145649",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145649.json",
-        "dateUpdated": "2026-12-06T15:04:02.094Z"
-      },
-      {
-        "cveId": "CVE-2026-145669",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145669",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145669.json",
-        "dateUpdated": "2026-12-06T15:04:00.979Z"
-      },
-      {
-        "cveId": "CVE-2026-145670",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145670",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145670.json",
-        "dateUpdated": "2026-12-06T15:03:59.770Z"
-      },
-      {
-        "cveId": "CVE-2026-145677",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145677",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145677.json",
-        "dateUpdated": "2026-12-06T15:03:58.607Z"
-      },
-      {
-        "cveId": "CVE-2026-145760",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145760",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145760.json",
-        "dateUpdated": "2026-12-06T11:07:11.059Z"
-      },
-      {
-        "cveId": "CVE-2026-145796",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145796",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145796.json",
-        "dateUpdated": "2026-12-06T15:03:57.422Z"
-      },
-      {
-        "cveId": "CVE-2026-145797",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145797",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145797.json",
-        "dateUpdated": "2026-12-06T15:03:56.267Z"
-      },
-      {
-        "cveId": "CVE-2026-145798",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145798",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145798.json",
-        "dateUpdated": "2026-12-06T15:03:55.092Z"
-      },
-      {
-        "cveId": "CVE-2026-145799",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145799",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145799.json",
-        "dateUpdated": "2026-12-06T15:03:53.832Z"
-      },
-      {
-        "cveId": "CVE-2026-145800",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145800",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145800.json",
-        "dateUpdated": "2026-12-06T15:03:52.667Z"
-      },
-      {
-        "cveId": "CVE-2026-145801",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145801",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145801.json",
-        "dateUpdated": "2026-12-06T15:03:51.478Z"
-      },
-      {
-        "cveId": "CVE-2026-145802",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145802",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145802.json",
-        "dateUpdated": "2026-12-06T15:03:50.365Z"
-      },
-      {
-        "cveId": "CVE-2026-145803",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145803",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145803.json",
-        "dateUpdated": "2026-12-06T15:03:49.213Z"
-      },
-      {
-        "cveId": "CVE-2026-145804",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145804",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145804.json",
-        "dateUpdated": "2026-12-06T15:03:47.968Z"
-      },
-      {
-        "cveId": "CVE-2026-145805",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145805",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145805.json",
-        "dateUpdated": "2026-12-06T18:29:32.942Z"
-      },
-      {
-        "cveId": "CVE-2026-145806",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145806",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145806.json",
-        "dateUpdated": "2026-12-06T18:29:31.675Z"
-      },
-      {
-        "cveId": "CVE-2026-145807",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145807",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145807.json",
-        "dateUpdated": "2026-12-06T18:29:30.310Z"
-      },
-      {
-        "cveId": "CVE-2026-145808",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145808",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145808.json",
-        "dateUpdated": "2026-12-06T18:29:29.007Z"
-      },
-      {
-        "cveId": "CVE-2026-145809",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145809",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145809.json",
-        "dateUpdated": "2026-12-06T18:29:27.817Z"
-      },
-      {
-        "cveId": "CVE-2026-145810",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145810",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145810.json",
-        "dateUpdated": "2026-12-06T18:29:26.628Z"
-      },
-      {
-        "cveId": "CVE-2026-145811",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145811",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145811.json",
-        "dateUpdated": "2026-12-06T18:29:25.354Z"
-      },
-      {
-        "cveId": "CVE-2026-145812",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145812",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145812.json",
-        "dateUpdated": "2026-12-06T18:29:24.116Z"
-      },
-      {
-        "cveId": "CVE-2026-145813",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145813",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145813.json",
-        "dateUpdated": "2026-12-06T18:29:22.983Z"
-      },
-      {
-        "cveId": "CVE-2026-145814",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145814",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145814.json",
-        "dateUpdated": "2026-12-06T18:29:21.725Z"
-      },
-      {
-        "cveId": "CVE-2026-145815",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145815",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145815.json",
-        "dateUpdated": "2026-12-06T18:29:20.436Z"
-      },
-      {
-        "cveId": "CVE-2026-145816",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145816",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145816.json",
-        "dateUpdated": "2026-12-06T18:29:19.150Z"
-      },
-      {
-        "cveId": "CVE-2026-145817",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145817",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145817.json",
-        "dateUpdated": "2026-12-06T18:29:17.803Z"
-      },
-      {
-        "cveId": "CVE-2026-145818",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145818",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145818.json",
-        "dateUpdated": "2026-12-06T18:29:16.564Z"
-      },
-      {
-        "cveId": "CVE-2026-145819",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145819",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145819.json",
-        "dateUpdated": "2026-12-06T18:29:15.362Z"
-      },
-      {
-        "cveId": "CVE-2026-145820",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145820",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145820.json",
-        "dateUpdated": "2026-12-06T18:29:14.209Z"
-      },
-      {
-        "cveId": "CVE-2026-145821",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145821",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145821.json",
-        "dateUpdated": "2026-12-06T18:29:12.995Z"
-      },
-      {
-        "cveId": "CVE-2026-145822",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145822",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145822.json",
-        "dateUpdated": "2026-12-06T18:29:11.824Z"
-      },
-      {
-        "cveId": "CVE-2026-145823",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145823",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145823.json",
-        "dateUpdated": "2026-12-06T18:29:10.604Z"
-      },
-      {
-        "cveId": "CVE-2026-145824",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145824",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145824.json",
-        "dateUpdated": "2026-12-06T18:29:09.400Z"
-      },
-      {
-        "cveId": "CVE-2026-145825",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145825",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145825.json",
-        "dateUpdated": "2026-12-06T18:29:08.262Z"
-      },
-      {
-        "cveId": "CVE-2026-145826",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145826",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145826.json",
-        "dateUpdated": "2026-12-06T18:29:06.999Z"
-      },
-      {
-        "cveId": "CVE-2026-145827",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145827",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145827.json",
-        "dateUpdated": "2026-12-06T18:29:05.731Z"
-      },
-      {
-        "cveId": "CVE-2026-145828",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145828",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145828.json",
-        "dateUpdated": "2026-12-06T18:29:04.569Z"
-      },
-      {
-        "cveId": "CVE-2026-145829",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145829",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145829.json",
-        "dateUpdated": "2026-12-06T18:29:03.359Z"
-      },
-      {
-        "cveId": "CVE-2026-145830",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145830",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145830.json",
-        "dateUpdated": "2026-12-06T18:29:02.185Z"
-      },
-      {
-        "cveId": "CVE-2026-145831",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145831",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145831.json",
-        "dateUpdated": "2026-12-06T18:29:00.864Z"
-      },
-      {
-        "cveId": "CVE-2026-145832",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145832",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145832.json",
-        "dateUpdated": "2026-12-06T18:28:59.660Z"
-      },
-      {
-        "cveId": "CVE-2026-93466",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-93466",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/93xxx/CVE-2026-93466.json",
-        "dateUpdated": "2026-12-06T15:16:29.360Z"
-      }
-    ],
-    "updated": [
-      {
-        "cveId": "CVE-2025-14368",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2025-14368",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/14xxx/CVE-2025-14368.json",
-        "dateUpdated": "2026-12-06T16:47:19.824Z"
-      },
-      {
-        "cveId": "CVE-2025-71479",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2025-71479",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2025/71xxx/CVE-2025-71479.json",
-        "dateUpdated": "2026-12-06T14:39:38.902Z"
-      },
-      {
-        "cveId": "CVE-2026-103328",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-103328",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/103xxx/CVE-2026-103328.json",
-        "dateUpdated": "2026-12-06T16:55:09.959Z"
-      },
-      {
-        "cveId": "CVE-2026-104640",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-104640",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104640.json",
-        "dateUpdated": "2026-12-06T16:53:13.089Z"
-      },
-      {
-        "cveId": "CVE-2026-10649",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-10649",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/10xxx/CVE-2026-10649.json",
-        "dateUpdated": "2026-12-06T15:28:21.380Z"
-      },
-      {
-        "cveId": "CVE-2026-111281",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-111281",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111281.json",
-        "dateUpdated": "2026-12-06T18:25:00.738Z"
-      },
-      {
-        "cveId": "CVE-2026-111968",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-111968",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111968.json",
-        "dateUpdated": "2026-12-06T16:53:00.158Z"
-      },
-      {
-        "cveId": "CVE-2026-116527",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-116527",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/116xxx/CVE-2026-116527.json",
-        "dateUpdated": "2026-12-06T16:54:57.064Z"
-      },
-      {
-        "cveId": "CVE-2026-118203",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-118203",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118203.json",
-        "dateUpdated": "2026-12-06T16:48:24.115Z"
-      },
-      {
-        "cveId": "CVE-2026-118419",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-118419",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118419.json",
-        "dateUpdated": "2026-12-06T16:52:08.233Z"
-      },
-      {
-        "cveId": "CVE-2026-119041",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-119041",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119041.json",
-        "dateUpdated": "2026-12-06T16:52:21.263Z"
-      },
-      {
-        "cveId": "CVE-2026-119106",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-119106",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119106.json",
-        "dateUpdated": "2026-12-06T16:40:54.345Z"
-      },
-      {
-        "cveId": "CVE-2026-120068",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-120068",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120068.json",
-        "dateUpdated": "2026-12-06T16:40:28.608Z"
-      },
-      {
-        "cveId": "CVE-2026-120078",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-120078",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120078.json",
-        "dateUpdated": "2026-12-06T16:40:15.680Z"
-      },
-      {
-        "cveId": "CVE-2026-120601",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-120601",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/120xxx/CVE-2026-120601.json",
-        "dateUpdated": "2026-12-06T16:40:02.758Z"
-      },
-      {
-        "cveId": "CVE-2026-121838",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-121838",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/121xxx/CVE-2026-121838.json",
-        "dateUpdated": "2026-12-06T16:40:41.489Z"
-      },
-      {
-        "cveId": "CVE-2026-123045",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-123045",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/123xxx/CVE-2026-123045.json",
-        "dateUpdated": "2026-12-06T16:54:44.150Z"
-      },
-      {
-        "cveId": "CVE-2026-128903",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-128903",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128903.json",
-        "dateUpdated": "2026-12-06T16:52:47.198Z"
-      },
-      {
-        "cveId": "CVE-2026-130149",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-130149",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/130xxx/CVE-2026-130149.json",
-        "dateUpdated": "2026-12-06T16:49:28.932Z"
-      },
-      {
-        "cveId": "CVE-2026-132060",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-132060",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132060.json",
-        "dateUpdated": "2026-12-06T16:52:34.224Z"
-      },
-      {
-        "cveId": "CVE-2026-132063",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-132063",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132063.json",
-        "dateUpdated": "2026-12-06T16:55:22.842Z"
-      },
-      {
-        "cveId": "CVE-2026-132067",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-132067",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132067.json",
-        "dateUpdated": "2026-12-06T16:53:26.071Z"
-      },
-      {
-        "cveId": "CVE-2026-133924",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-133924",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/133xxx/CVE-2026-133924.json",
-        "dateUpdated": "2026-12-06T16:49:54.723Z"
-      },
-      {
-        "cveId": "CVE-2026-136104",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136104",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136104.json",
-        "dateUpdated": "2026-12-06T16:46:40.508Z"
-      },
-      {
-        "cveId": "CVE-2026-136895",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136895",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136895.json",
-        "dateUpdated": "2026-12-06T16:48:11.304Z"
-      },
-      {
-        "cveId": "CVE-2026-137271",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137271",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137271.json",
-        "dateUpdated": "2026-12-06T16:49:15.993Z"
-      },
-      {
-        "cveId": "CVE-2026-137330",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137330",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137330.json",
-        "dateUpdated": "2026-12-06T16:41:07.232Z"
-      },
-      {
-        "cveId": "CVE-2026-137338",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137338",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137338.json",
-        "dateUpdated": "2026-12-06T16:49:03.161Z"
-      },
-      {
-        "cveId": "CVE-2026-137346",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137346",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137346.json",
-        "dateUpdated": "2026-12-06T16:48:36.929Z"
-      },
-      {
-        "cveId": "CVE-2026-137773",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-137773",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/137xxx/CVE-2026-137773.json",
-        "dateUpdated": "2026-12-06T16:54:31.226Z"
-      },
-      {
-        "cveId": "CVE-2026-13141",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-13141",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/13xxx/CVE-2026-13141.json",
-        "dateUpdated": "2026-12-06T16:51:54.766Z"
-      },
-      {
-        "cveId": "CVE-2026-140273",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-140273",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/140xxx/CVE-2026-140273.json",
-        "dateUpdated": "2026-12-06T16:47:06.921Z"
-      },
-      {
-        "cveId": "CVE-2026-141455",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-141455",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/141xxx/CVE-2026-141455.json",
-        "dateUpdated": "2026-12-06T16:49:41.829Z"
-      },
-      {
-        "cveId": "CVE-2026-142631",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142631",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142631.json",
-        "dateUpdated": "2026-12-06T16:48:49.842Z"
-      },
-      {
-        "cveId": "CVE-2026-142640",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142640",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142640.json",
-        "dateUpdated": "2026-12-06T16:47:58.417Z"
-      },
-      {
-        "cveId": "CVE-2026-142685",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142685",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142685.json",
-        "dateUpdated": "2026-12-06T16:46:53.560Z"
-      },
-      {
-        "cveId": "CVE-2026-145664",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145664",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145664.json",
-        "dateUpdated": "2026-12-06T14:39:40.334Z"
-      },
-      {
-        "cveId": "CVE-2026-145665",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145665",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145665.json",
-        "dateUpdated": "2026-12-06T14:39:41.762Z"
-      },
-      {
-        "cveId": "CVE-2026-145666",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145666",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145666.json",
-        "dateUpdated": "2026-12-06T14:39:43.089Z"
-      },
-      {
-        "cveId": "CVE-2026-145667",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145667",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145667.json",
-        "dateUpdated": "2026-12-06T14:39:44.590Z"
-      },
-      {
-        "cveId": "CVE-2026-145668",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145668",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145668.json",
-        "dateUpdated": "2026-12-06T14:39:45.964Z"
-      },
-      {
-        "cveId": "CVE-2026-18764",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-18764",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/18xxx/CVE-2026-18764.json",
-        "dateUpdated": "2026-12-06T16:41:20.134Z"
-      },
-      {
-        "cveId": "CVE-2026-33818",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-33818",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/33xxx/CVE-2026-33818.json",
-        "dateUpdated": "2026-12-06T17:21:25.977Z"
-      },
-      {
-        "cveId": "CVE-2026-41866",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-41866",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/41xxx/CVE-2026-41866.json",
-        "dateUpdated": "2026-12-06T16:39:49.259Z"
-      },
-      {
-        "cveId": "CVE-2026-41867",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-41867",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/41xxx/CVE-2026-41867.json",
-        "dateUpdated": "2026-12-06T16:39:36.365Z"
-      },
-      {
-        "cveId": "CVE-2026-42504",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-42504",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/42xxx/CVE-2026-42504.json",
-        "dateUpdated": "2026-12-06T17:21:24.507Z"
-      },
-      {
-        "cveId": "CVE-2026-47796",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47796",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47796.json",
-        "dateUpdated": "2026-12-06T16:39:23.463Z"
-      },
-      {
-        "cveId": "CVE-2026-47797",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47797",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47797.json",
-        "dateUpdated": "2026-12-06T16:39:10.570Z"
-      },
-      {
-        "cveId": "CVE-2026-47798",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47798",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47798.json",
-        "dateUpdated": "2026-12-06T16:38:57.663Z"
-      },
-      {
-        "cveId": "CVE-2026-47799",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47799",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47799.json",
-        "dateUpdated": "2026-12-06T16:38:44.746Z"
-      },
-      {
-        "cveId": "CVE-2026-47804",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47804",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47804.json",
-        "dateUpdated": "2026-12-06T16:38:31.829Z"
-      },
-      {
-        "cveId": "CVE-2026-47805",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47805",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47805.json",
-        "dateUpdated": "2026-12-06T16:38:18.896Z"
-      },
-      {
-        "cveId": "CVE-2026-47806",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47806",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47806.json",
-        "dateUpdated": "2026-12-06T16:38:06.018Z"
-      },
-      {
-        "cveId": "CVE-2026-47808",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47808",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47808.json",
-        "dateUpdated": "2026-12-06T16:37:53.082Z"
-      },
-      {
-        "cveId": "CVE-2026-47810",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47810",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47810.json",
-        "dateUpdated": "2026-12-06T16:37:40.198Z"
-      },
-      {
-        "cveId": "CVE-2026-47811",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47811",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47811.json",
-        "dateUpdated": "2026-12-06T16:37:27.348Z"
-      },
-      {
-        "cveId": "CVE-2026-47815",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47815",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47815.json",
-        "dateUpdated": "2026-12-06T16:37:14.433Z"
-      },
-      {
-        "cveId": "CVE-2026-47817",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47817",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47817.json",
-        "dateUpdated": "2026-12-06T16:37:01.500Z"
-      },
-      {
-        "cveId": "CVE-2026-47854",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47854",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47854.json",
-        "dateUpdated": "2026-12-06T16:36:48.089Z"
-      },
-      {
-        "cveId": "CVE-2026-47855",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-47855",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/47xxx/CVE-2026-47855.json",
-        "dateUpdated": "2026-12-06T16:36:34.607Z"
-      },
-      {
-        "cveId": "CVE-2026-59325",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-59325",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/59xxx/CVE-2026-59325.json",
-        "dateUpdated": "2026-12-06T16:36:21.674Z"
-      },
-      {
-        "cveId": "CVE-2026-59384",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-59384",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/59xxx/CVE-2026-59384.json",
-        "dateUpdated": "2026-12-06T16:36:08.760Z"
-      },
-      {
-        "cveId": "CVE-2026-76768",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-76768",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/76xxx/CVE-2026-76768.json",
-        "dateUpdated": "2026-12-06T16:35:29.885Z"
-      },
-      {
-        "cveId": "CVE-2026-81084",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-81084",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81084.json",
-        "dateUpdated": "2026-12-06T16:42:11.631Z"
-      },
-      {
-        "cveId": "CVE-2026-81107",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-81107",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81107.json",
-        "dateUpdated": "2026-12-06T16:41:58.749Z"
-      },
-      {
-        "cveId": "CVE-2026-81117",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-81117",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81117.json",
-        "dateUpdated": "2026-12-06T16:41:45.897Z"
-      },
-      {
-        "cveId": "CVE-2026-81122",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-81122",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81122.json",
-        "dateUpdated": "2026-12-06T16:41:32.992Z"
-      },
-      {
-        "cveId": "CVE-2026-81132",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-81132",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81132.json",
-        "dateUpdated": "2026-12-06T16:35:55.749Z"
-      },
-      {
-        "cveId": "CVE-2026-81137",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-81137",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/81xxx/CVE-2026-81137.json",
-        "dateUpdated": "2026-12-06T16:35:42.825Z"
-      },
-      {
-        "cveId": "CVE-2026-89272",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-89272",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89272.json",
-        "dateUpdated": "2026-12-06T16:54:05.398Z"
-      },
-      {
-        "cveId": "CVE-2026-89273",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-89273",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/89xxx/CVE-2026-89273.json",
-        "dateUpdated": "2026-12-06T16:53:51.920Z"
-      },
-      {
-        "cveId": "CVE-2026-92711",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-92711",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92711.json",
-        "dateUpdated": "2026-12-06T16:47:32.704Z"
-      },
-      {
-        "cveId": "CVE-2026-92988",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-92988",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/92xxx/CVE-2026-92988.json",
-        "dateUpdated": "2026-12-06T16:54:18.291Z"
-      },
-      {
-        "cveId": "CVE-2026-94248",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-94248",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/94xxx/CVE-2026-94248.json",
-        "dateUpdated": "2026-12-06T16:53:38.992Z"
-      },
-      {
-        "cveId": "CVE-2026-96610",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-96610",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/96xxx/CVE-2026-96610.json",
-        "dateUpdated": "2026-12-06T16:47:45.596Z"
-      }
-    ],
-    "error": []
-  },
-  {
-    "fetchTime": "2026-12-06T10:16:00.349Z",
-    "numberOfChanges": 45,
-    "new": [
-      {
-        "cveId": "CVE-2026-104640",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-104640",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/104xxx/CVE-2026-104640.json",
-        "dateUpdated": "2026-12-06T06:00:08.739Z"
-      },
-      {
-        "cveId": "CVE-2026-111968",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-111968",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/111xxx/CVE-2026-111968.json",
-        "dateUpdated": "2026-12-06T06:00:08.915Z"
-      },
-      {
-        "cveId": "CVE-2026-118419",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-118419",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118419.json",
-        "dateUpdated": "2026-12-06T06:00:10.815Z"
-      },
-      {
-        "cveId": "CVE-2026-119041",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-119041",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/119xxx/CVE-2026-119041.json",
-        "dateUpdated": "2026-12-06T06:00:10.383Z"
-      },
-      {
-        "cveId": "CVE-2026-128903",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-128903",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/128xxx/CVE-2026-128903.json",
-        "dateUpdated": "2026-12-06T06:00:09.350Z"
-      },
-      {
-        "cveId": "CVE-2026-132060",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-132060",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132060.json",
-        "dateUpdated": "2026-12-06T06:00:09.524Z"
-      },
-      {
-        "cveId": "CVE-2026-132067",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-132067",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/132xxx/CVE-2026-132067.json",
-        "dateUpdated": "2026-12-06T06:00:08.556Z"
-      },
-      {
-        "cveId": "CVE-2026-136104",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136104",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136104.json",
-        "dateUpdated": "2026-12-06T08:00:22.261Z"
-      },
-      {
-        "cveId": "CVE-2026-13141",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-13141",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/13xxx/CVE-2026-13141.json",
-        "dateUpdated": "2026-12-06T06:00:10.988Z"
-      },
-      {
-        "cveId": "CVE-2026-145738",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145738",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145738.json",
-        "dateUpdated": "2026-12-06T06:46:56.593Z"
-      },
-      {
-        "cveId": "CVE-2026-145754",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145754",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145754.json",
-        "dateUpdated": "2026-12-06T07:52:22.570Z"
-      },
-      {
-        "cveId": "CVE-2026-145755",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145755",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145755.json",
-        "dateUpdated": "2026-12-06T08:07:04.214Z"
-      }
-    ],
-    "updated": [
-      {
-        "cveId": "CVE-2026-118083",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-118083",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/118xxx/CVE-2026-118083.json",
-        "dateUpdated": "2026-12-06T08:59:54.606Z"
-      },
-      {
-        "cveId": "CVE-2026-136331",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136331",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136331.json",
-        "dateUpdated": "2026-12-06T04:44:57.240Z"
-      },
-      {
-        "cveId": "CVE-2026-136347",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136347",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136347.json",
-        "dateUpdated": "2026-12-06T04:47:41.532Z"
-      },
-      {
-        "cveId": "CVE-2026-136353",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136353",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136353.json",
-        "dateUpdated": "2026-12-06T04:47:23.396Z"
-      },
-      {
-        "cveId": "CVE-2026-136354",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136354",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136354.json",
-        "dateUpdated": "2026-12-06T04:48:05.588Z"
-      },
-      {
-        "cveId": "CVE-2026-136355",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136355",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136355.json",
-        "dateUpdated": "2026-12-06T04:51:55.228Z"
-      },
-      {
-        "cveId": "CVE-2026-136358",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136358",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136358.json",
-        "dateUpdated": "2026-12-06T04:43:43.195Z"
-      },
-      {
-        "cveId": "CVE-2026-136359",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136359",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136359.json",
-        "dateUpdated": "2026-12-06T04:50:05.515Z"
-      },
-      {
-        "cveId": "CVE-2026-136360",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136360",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136360.json",
-        "dateUpdated": "2026-12-06T04:45:37.208Z"
-      },
-      {
-        "cveId": "CVE-2026-136361",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136361",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136361.json",
-        "dateUpdated": "2026-12-06T04:44:25.432Z"
-      },
-      {
-        "cveId": "CVE-2026-136362",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136362",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136362.json",
-        "dateUpdated": "2026-12-06T04:39:42.464Z"
-      },
-      {
-        "cveId": "CVE-2026-136363",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136363",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136363.json",
-        "dateUpdated": "2026-12-06T04:37:17.413Z"
-      },
-      {
-        "cveId": "CVE-2026-136364",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136364",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136364.json",
-        "dateUpdated": "2026-12-06T04:36:14.100Z"
-      },
-      {
-        "cveId": "CVE-2026-136365",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136365",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136365.json",
-        "dateUpdated": "2026-12-06T04:37:12.943Z"
-      },
-      {
-        "cveId": "CVE-2026-136366",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136366",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136366.json",
-        "dateUpdated": "2026-12-06T04:45:47.257Z"
-      },
-      {
-        "cveId": "CVE-2026-136367",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136367",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136367.json",
-        "dateUpdated": "2026-12-06T04:51:56.997Z"
-      },
-      {
-        "cveId": "CVE-2026-136368",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136368",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136368.json",
-        "dateUpdated": "2026-12-06T04:44:55.433Z"
-      },
-      {
-        "cveId": "CVE-2026-136369",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136369",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136369.json",
-        "dateUpdated": "2026-12-06T04:47:44.787Z"
-      },
-      {
-        "cveId": "CVE-2026-136370",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136370",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136370.json",
-        "dateUpdated": "2026-12-06T04:36:15.904Z"
-      },
-      {
-        "cveId": "CVE-2026-136371",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136371",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136371.json",
-        "dateUpdated": "2026-12-06T04:42:24.311Z"
-      },
-      {
-        "cveId": "CVE-2026-136372",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136372",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136372.json",
-        "dateUpdated": "2026-12-06T04:50:18.090Z"
-      },
-      {
-        "cveId": "CVE-2026-136373",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136373",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136373.json",
-        "dateUpdated": "2026-12-06T04:35:54.304Z"
-      },
-      {
-        "cveId": "CVE-2026-136374",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136374",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136374.json",
-        "dateUpdated": "2026-12-06T04:39:09.327Z"
-      },
-      {
-        "cveId": "CVE-2026-136375",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136375",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136375.json",
-        "dateUpdated": "2026-12-06T04:45:34.085Z"
-      },
-      {
-        "cveId": "CVE-2026-136376",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136376",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136376.json",
-        "dateUpdated": "2026-12-06T04:49:32.640Z"
-      },
-      {
-        "cveId": "CVE-2026-136377",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-136377",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/136xxx/CVE-2026-136377.json",
-        "dateUpdated": "2026-12-06T04:36:06.921Z"
-      },
-      {
-        "cveId": "CVE-2026-142122",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142122",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142122.json",
-        "dateUpdated": "2026-12-06T04:38:11.921Z"
-      },
-      {
-        "cveId": "CVE-2026-142123",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142123",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142123.json",
-        "dateUpdated": "2026-12-06T04:42:58.124Z"
-      },
-      {
-        "cveId": "CVE-2026-142141",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-142141",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/142xxx/CVE-2026-142141.json",
-        "dateUpdated": "2026-12-06T04:38:32.510Z"
-      },
-      {
-        "cveId": "CVE-2026-145555",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-145555",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/145xxx/CVE-2026-145555.json",
-        "dateUpdated": "2026-12-06T02:08:38.374Z"
-      },
-      {
-        "cveId": "CVE-2026-16529",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-16529",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/16xxx/CVE-2026-16529.json",
-        "dateUpdated": "2026-12-06T06:24:53.322Z"
-      },
-      {
-        "cveId": "CVE-2026-33818",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-33818",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/33xxx/CVE-2026-33818.json",
-        "dateUpdated": "2026-12-06T05:23:08.937Z"
-      },
-      {
-        "cveId": "CVE-2026-42504",
-        "cveOrgLink": "https://www.cve.org/CVERecord?id=CVE-2026-42504",
-        "githubLink": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/2026/42xxx/CVE-2026-42504.json",
-        "dateUpdated": "2026-12-06T05:23:07.454Z"
       }
     ],
     "error": []
